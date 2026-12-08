@@ -1,0 +1,18 @@
+{
+  "_readme": "SINGLE place to configure rewards. Score -> % of the game's target score -> tier. Prize text is whatever your school approves (fixed prizes only, never money/betting). Facilitator confirms on the laptop.",
+  "targets": {
+    "number-catcher": 2000,
+    "math-whack": 2500,
+    "element-shooter": 2000,
+    "dino-discovery": 2500,
+    "dont-press-it": 2000,
+    "reaction-trap": 2200
+  },
+  "tiers": [
+    { "id": "champion", "label": "Champion", "minPercentOfTarget": 100, "prize": "Champion prize (set by your school)", "needsConfirmation": true },
+    { "id": "near-win", "label": "Near-win", "minPercentOfTarget": 70, "prize": "Near-win prize (set by your school)", "needsConfirmation": true },
+    { "id": "participation", "label": "Participation", "minPercentOfTarget": 0, "prize": "Thanks for playing!", "needsConfirmation": false }
+  ],
+  "normalizedPointsMax": 1000,
+  "normalizedCapPercent": 150
+}

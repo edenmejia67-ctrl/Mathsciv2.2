@@ -1,0 +1,16 @@
+{
+  "name": "neurocade",
+  "version": "2.0.0",
+  "private": true,
+  "description": "NEUROCADE unified school arcade: laptop display + phone controller, six mini-games, shared leaderboard and rewards",
+  "main": "server/index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/core.test.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}

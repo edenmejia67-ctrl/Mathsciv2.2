@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEUROCADE Arcade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/arcade.css">
+</head>
+<body>
+<div id="frame"><div id="stage">
+  <div id="power" class="screen on"><div class="box"><h1>NEURO<span>CADE</span></h1><p>MATH · SCIENCE · TRICKY</p><button id="powerBtn" class="big">▶ POWER ON</button><small>Click once to enable sound</small></div></div>
+
+  <section id="s-qr" class="screen">
+    <div class="shade"></div>
+    <header class="top"><div class="logo">✦ NEURO<span>CADE</span></div><div class="live"><i></i> ARCADE ONLINE</div></header>
+    <div class="qrgrid">
+      <div class="welcome"><div class="eyebrow">WELCOME, PLAYER</div><h2>YOUR GAME<br><em>STARTS HERE.</em></h2><p>Grab your phone. Scan the code. Your phone becomes the controller.</p>
+        <div class="steps"><div><b>01</b><span>OPEN YOUR<br>PHONE CAMERA</span></div><div><b>02</b><span>SCAN THE<br>QR CODE</span></div><div><b>03</b><span>ENTER A<br>NICKNAME</span></div></div>
+        <div class="roomrow"><span>ROOM CODE</span><strong id="roomCode">-----</strong></div>
+        <div class="waiting"><span class="pulse"></span><div><b id="waitTitle">WAITING FOR PLAYER</b><small id="waitSub">Your name appears here when your phone connects.</small></div></div></div>
+      <div class="qrcard"><div class="qrtop">PLAYER CONNECTION PORTAL</div><div class="qrframe"><img id="qrImg" alt="Controller QR code"><div id="qrHolder">GENERATING…</div></div><h3>SCAN TO <span>JOIN</span></h3><p id="urlText">&nbsp;</p><div class="noapp">NO APP INSTALL REQUIRED</div></div>
+    </div>
+  </section>
+
+  <section id="s-dice" class="screen">
+    <header class="top"><div class="logo">✦ NEURO<span>CADE</span></div><div class="player" id="diceWho">PLAYER</div></header>
+    <div class="dicewrap" id="diceWrap"><canvas id="dicefx" width="1600" height="900"></canvas>
+      <h2 id="diceTitle">TAP <em>ROLL</em> ON YOUR PHONE</h2>
+      <div class="scene"><div class="glow"></div><div class="cube idle" id="cube"></div><div class="shadow"></div></div>
+      <div id="diceTile" class="tile"><div class="ticon" id="tIcon">🎲</div><div class="ttxt"><div class="tname" id="tName">???</div><div class="tsub" id="tSub">YOUR GAME IS WAITING</div></div></div>
+      <div class="facerow" id="faceRow"></div></div>
+  </section>
+
+  <section id="s-intro" class="screen"><div class="shade"></div>
+    <div class="introwrap"><div class="cat" id="iCat"></div><h2 id="iTitle"></h2><div class="isub" id="iSub"></div>
+      <div class="irow"><img id="iArt" alt=""><div class="irules"><p id="iRules"></p><div class="controls" id="iControls"></div></div></div>
+      <div class="loadbar"><i id="iBar"></i></div><small id="iHint">Loading game…</small></div></section>
+
+  <section id="s-play" class="screen"><canvas id="game" width="1600" height="900"></canvas>
+    <div id="who">PLAYER</div><div id="count" class="hide">3</div>
+    <div id="pause" class="hide"><div><h2>CONTROLLER DISCONNECTED</h2><p>Open the controller page again. Game paused.</p><b id="pauseT"></b></div></div></section>
+
+  <section id="s-over" class="screen"><div class="shade dark"></div>
+    <div class="overwrap"><canvas id="overfx" width="1600" height="900"></canvas><div class="gotitle" id="goTitle">GAME OVER</div><div class="goname" id="goName"></div><div class="goscore"><small>FINAL SCORE</small><b id="goScore">0</b></div>
+      <div class="gobadges" id="goBadges"></div><div class="gometrics" id="goMetrics"></div><div class="gomsg" id="goMsg"></div></div></section>
+
+  <section id="s-board" class="screen"><div class="shade dark"></div>
+    <div class="boardwrap"><div class="btabs" id="bTabs"></div><div class="blist" id="bList"></div>
+      <aside class="reward" id="reward"><img src="assets/common/svg/reward_gift.svg" alt=""><h3 id="rTier">REWARD</h3><p id="rPrize"></p><small id="rPct"></small><button id="rBtn" class="big hide">✔ REWARD GIVEN · NEXT PLAYER</button><small id="rAuto"></small></aside></div></section>
+
+  <section id="s-reset" class="screen"><div class="shade dark"></div><div class="resetwrap"><canvas id="ring" width="500" height="500"></canvas><h2>NEXT PLAYER!</h2><p id="resetMsg">Resetting the arcade…</p></div></section>
+
+  <div id="hudbar"><span id="net">● connecting</span><button id="mute" title="Mute">🔊</button></div>
+</div></div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="shared/constants.js"></script>
+<script src="arcade/managers.js"></script>
+<script src="arcade/app.js"></script>
+</body></html>

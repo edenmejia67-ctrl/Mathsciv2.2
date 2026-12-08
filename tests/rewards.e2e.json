@@ -1,0 +1,3 @@
+{ "targets": { "number-catcher": 2000, "math-whack": 2500, "element-shooter": 2000, "dino-discovery": 2500, "dont-press-it": 2000, "reaction-trap": 2200 },
+  "tiers": [ { "id": "champion", "label": "Champion", "minPercentOfTarget": 0, "prize": "E2E test prize", "needsConfirmation": true } ],
+  "normalizedPointsMax": 1000, "normalizedCapPercent": 150 }

@@ -1,0 +1,11 @@
+{
+  "_readme": "Dice odds. Relative weights, NOT percentages (they are normalised). Equal weights = fair dice. The three 'fun' games are weighted up; the two tricky ones down. Edit and redeploy. Env DICE_FILE can point to another file.",
+  "weights": {
+    "number-catcher": 22,
+    "math-whack": 22,
+    "element-shooter": 22,
+    "dino-discovery": 16,
+    "dont-press-it": 9,
+    "reaction-trap": 9
+  }
+}

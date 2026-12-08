@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="900" viewBox="0 0 820 900">
+<defs><linearGradient id="p" x2="0" y2="1"><stop stop-color="#19155d"/><stop offset="1" stop-color="#080d2d"/></linearGradient><linearGradient id="e"><stop stop-color="#29d5ff"/><stop offset=".55" stop-color="#ad55ff"/><stop offset="1" stop-color="#ffca54"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="8" y="8" width="804" height="884" rx="34" fill="url(#p)" stroke="url(#e)" stroke-width="8" filter="url(#g)"/>
+<rect x="36" y="34" width="748" height="92" rx="22" fill="#21156e" stroke="#a45dff" stroke-width="3"/>
+<g fill="#fff" font-family="Arial,sans-serif" text-anchor="middle"><text x="410" y="91" font-weight="800" font-size="40">RESULT SUMMARY</text><text x="410" y="168" font-size="23" fill="#b9c9ff">GAME NAME • PROVIDED BY THE ACTIVE GAME</text></g>
+<rect x="48" y="200" width="724" height="220" rx="24" fill="#10194d" stroke="#4d78ff" stroke-width="3"/>
+<text x="410" y="254" fill="#dce7ff" text-anchor="middle" font-size="26" font-family="Arial,sans-serif">FINAL SCORE</text><text x="410" y="365" fill="#ffdc70" text-anchor="middle" font-weight="800" font-size="100" font-family="Arial,sans-serif">— — —</text>
+<g fill="#d8e7ff" font-family="Arial,sans-serif" font-size="22"><text x="82" y="480">RANK</text><text x="440" y="480">PERSONAL BEST</text><text x="82" y="610">HIGHLIGHT METRIC</text><text x="440" y="610">REWARD</text></g>
+<g fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="34"><text x="82" y="535"># —</text><text x="440" y="535">— — —</text><text x="82" y="665">— — —</text><text x="440" y="665">— — —</text></g>
+<rect x="48" y="730" width="340" height="94" rx="22" fill="#5423a7" stroke="#c56cff" stroke-width="4"/><rect x="432" y="730" width="340" height="94" rx="22" fill="#704200" stroke="#ffc54d" stroke-width="4"/>
+<text x="218" y="788" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="800">PLAY AGAIN</text><text x="602" y="788" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="800">LEADERBOARD</text>
+</svg>

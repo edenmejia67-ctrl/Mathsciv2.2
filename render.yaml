@@ -1,0 +1,11 @@
+# Optional Render blueprint. Manual setup works too: Build `npm install`, Start `npm start`.
+services:
+  - type: web
+    name: neurocade
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    # PUBLIC_URL is NOT needed: the QR link follows the domain the laptop page is opened on.
+    # To keep the leaderboard across restarts, attach a persistent disk and set DATA_DIR to its mount path.

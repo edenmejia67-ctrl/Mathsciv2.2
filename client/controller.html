@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#070a1c"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>NEUROCADE Controller</title>
+<link rel="stylesheet" href="css/controller.css">
+</head>
+<body>
+<main id="app">
+  <section id="join" class="view on">
+    <h1>NEURO<span>CADE</span></h1><p class="tag">WIRELESS GAMEPAD</p>
+    <form id="joinForm" autocomplete="off">
+      <label>NICKNAME<input id="nick" maxlength="14" placeholder="Your arcade name" autocapitalize="words" required></label>
+      <label>ROOM CODE<input id="code" maxlength="5" placeholder="ABCDE" autocapitalize="characters" required></label>
+      <button id="joinBtn" type="submit">JOIN GAME</button>
+      <div id="joinErr" class="err"></div>
+    </form>
+  </section>
+  <section id="lobby" class="view">
+    <div class="who" id="who"></div><h2 id="lobbyTitle">YOU'RE IN!</h2><p id="lobbyText">Tap the button to roll the dice.</p>
+    <button id="rollBtn" class="roll">🎲 ROLL THE DICE</button>
+  </section>
+  <section id="pad" class="view"><div id="padInner"></div><div id="padHint"></div></section>
+  <section id="msg" class="view"><h2 id="msgTitle"></h2><p id="msgText"></p><div class="score" id="msgScore"></div></section>
+  <div id="rotate"><div>↻<br>ROTATE YOUR PHONE<br><small>Landscape works best</small></div></div>
+  <div id="conn" class="off">connecting…</div>
+</main>
+<script src="/socket.io/socket.io.js"></script>
+<script src="shared/constants.js"></script>
+<script src="controller/layouts.js"></script>
+<script src="controller/controller-manager.js"></script>
+</body></html>
